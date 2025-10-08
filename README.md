@@ -30,6 +30,9 @@ I'm passionate about building robust, scalable web applications and constantly l
 
 ### ✨ Featured Projects
 
+* **[HorseSec](https://github.com/meez-111/api-security-platform)**
+    * HorseSec is a modern, enterprise-ready API security scanner designed for developers, security teams, and DevOps engineers. Unlike traditional security tools, HorseSec combines advanced detection algorithms with beautiful, actionable reports delivered directly to your inbox.
+
 * **[PyWalletAPI](https://github.com/meez-111/pywalletapi)**
     * This project is a robust and secure backend API for a personal digital wallet, built with Django and Django REST Framework. It allows users to manage their financial accounts, track income and expenses, and transfer funds between users.
     * 

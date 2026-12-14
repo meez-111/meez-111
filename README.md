@@ -1,68 +1,62 @@
-# Hi there, I'm Moaz Sabra! 👋
+# Hi, I'm Mouaz Mansour 👋
 
-### Aspiring Django Backend Developer | Cybersecurity Enthusiast | Pentester in Training
-
-I'm passionate about building robust, scalable web applications and constantly learning about new technologies and security practices. My journey in tech started with automating daily tasks with Python, and now I'm focused on mastering Django for backend development. I'm also deeply fascinated by cybersecurity and plan to specialize in penetration testing in the future. I believe a strong understanding of how applications are built is key to effectively securing them.
-
----
-
-### 🚀 What I'm Up To
-
--   📚 Currently diving deep into **Django REST Framework** and designing efficient database schemas.
--   🛠️ Building my first full-fledged **Django API project** (stay tuned!).
--   💡 Exploring **Docker** for containerization and deployment best practices.
--   🛡️ Continuously learning about **web application security**, ethical hacking methodologies, and network security.
--   💻 Practicing on **CTF (Capture The Flag)** challenges to sharpen my offensive security skills.
+### Linux System Administrator (RHCSA) | IT & Technical Support Engineer | Cloud & DevOps Enthusiast
+📍 **Riyadh, Saudi Arabia** (Transferable Iqama | Saudi Council of Engineers Accredited)  
+💼 **Currently:** VPS & Hosting Administrator at Sweesa Tech  
+🔗 **Connect with me:** [LinkedIn](https://linkedin.com/in/mouaz-mansour) | [mouaz.mansour.11@gmail.com](mailto:mouaz.mansour.11@gmail.com)
 
 ---
 
-### 💪 Skills & Technologies
-
-| Category          | Technologies                                     |
-| :---------------- | :----------------------------------------------- |
-| **Languages** | Python, SQL, Bash/Shell Scripting                |
-| **Web Frameworks**| Django, Django REST Framework                    |
-| **Databases** | PostgreSQL, SQLite                               |
-| **Tools & VCS** | Git, GitHub, VS Code, Linux, Nmap, Wireshark, Metasploit (learning) |
-| **Concepts** | RESTful APIs, MVC Architecture, Object-Oriented Programming, Data Structures & Algorithms, **Web Application Security, Network Security, Vulnerability Assessment, Threat Modeling, Incident Response (basic understanding)** |
+### 🚀 Featured Project & Journey
+* **[moaz-cloud-engineer-journey](https://github.com/meez-111/moaz-cloud-engineer-journey)** — My hands-on, multi-phase technical roadmap mastering Linux internals, networking fundamentals, Bash & Python automation, AWS core infrastructure, Docker containerization, Terraform (IaC), and GitHub Actions CI/CD.
 
 ---
 
-### ✨ Featured Projects
+### 🛠️ Tech Stack & Skills
 
-* **[HorseSec](https://github.com/meez-111/api-security-platform)**
-    * HorseSec is a modern, enterprise-ready API security scanner designed for developers, security teams, and DevOps engineers. Unlike traditional security tools, HorseSec combines advanced detection algorithms with beautiful, actionable reports delivered directly to your inbox.
-
-* **[PyWalletAPI](https://github.com/meez-111/pywalletapi)**
-    * This project is a robust and secure backend API for a personal digital wallet, built with Django and Django REST Framework. It allows users to manage their financial accounts, track income and expenses, and transfer funds between users.
-    * 
-* **[Removie](https://github.com/meez-111/Removie)**
-    * A modern and responsive movie browsing application built with React. Removie allows you to easily discover and search for movies using a clean, intuitive interface. The app fetches movie data from the TMDB (The Movie Database) API and tracks trending searches using Appwrite.
-
-* **[PyBlog](https://github.com/meez-111/pyblog)**
-    * PyBlog is a complete, feature-rich blog application built on the Django web framework.
-
-* **[PyblogAPI](https://github.com/meez-111/pyblogAPI)**
-    * PyBlog API is a robust RESTFul API, production-ready backend for a blog application, built with Django and Django REST Framework (DRF), demonstrating CRUD operations and user authentication.
-
-* **[PyShop](https://github.com/meez-111/pyshop-django-shop)**
-    * PyShop is a foundational e-commerce web application built with Django, designed to demonstrate core web development concepts.
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <strong>🐧 OS & Server Administration</strong><br/>
+      • Red Hat Enterprise Linux (RHEL), CentOS, Ubuntu<br/>
+      • systemd, SELinux, LVM, SSH, firewalls (iptables, firewalld)<br/>
+      • Web servers: Apache HTTP Server, Nginx<br/>
+      • VPS Hosting, log root-cause analysis, system performance monitoring
+    </td>
+    <td valign="top" width="50%">
+      <strong>☁️ Cloud & Infrastructure as Code</strong><br/>
+      • AWS Core Services (EC2, VPC, S3, IAM, Route 53, RDS)<br/>
+      • Preparing for AWS Certified Solutions Architect – Associate (SAA-C03)<br/>
+      • HashiCorp Terraform (Infrastructure as Code)<br/>
+      • Docker containerization & Virtualization
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <strong>⚙️ Automation & Scripting</strong><br/>
+      • Bash scripting (automation of backups, log rotation, server provisioning)<br/>
+      • Python scripting & development<br/>
+      • Git & GitHub, CI/CD with GitHub Actions
+    </td>
+    <td valign="top" width="50%">
+      <strong>🔌 Networking & Support</strong><br/>
+      • TCP/IP, DNS, DHCP, routing, subnetting<br/>
+      • L1/L2 hardware, OS, software, and connectivity troubleshooting<br/>
+      • Incident documentation & user support
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📬 Let's Connect!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for_the_badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moaz-sabra-3a7565330/)
----
-
-### 📊 GitHub Stats & Contributions
-
-These dynamic cards provide a quick overview of my activity and most used languages.
-
-[![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=meez-111&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=meez-111&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+### 📜 Certifications & Accreditations
+* **Red Hat Certified System Administrator (RHCSA)** | Credential ID: 260-077-532
+* **Saudi Council of Engineers (SCE)** | Accredited Specialist (Computer Science)
+* **B.Sc. in Computer Science** | Modern University for Technology and Information (MTI)
 
 ---
-*“إِنَّما نُحاوِلُ مُلكاً أَو نَموتُ فَنُعذَرا.”*
 
-*“The only way to do great work is to love what you do.” — Steve Jobs*
+### 📫 Let's Connect!
+- **Email:** mouaz.mansour.11@gmail.com
+- **LinkedIn:** [linkedin.com/in/mouaz-mansour](https://linkedin.com/in/mouaz-mansour)
+- **Portfolio Repository:** [moaz-cloud-engineer-journey](https://github.com/meez-111/moaz-cloud-engineer-journey)
